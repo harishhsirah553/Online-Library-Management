@@ -66,4 +66,4 @@ A simple yet powerful web-based Library Management System developed using **PHP*
 - Add Email Notifications for Due Books
 - Add Role-Based Access (Admin, Librarian, Member)
 
-> Created with ❤️ by [Sanjaykumar](https://www.linkedin.com/in/gotsanjay)
+> Created with ❤️ by [Harish](https://github.com/harishhsirah553/)
